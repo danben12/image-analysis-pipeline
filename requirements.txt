@@ -1,0 +1,15 @@
+numpy
+pandas
+tifffile
+nd2-python
+h5py
+scikit-learn
+matplotlib
+opencv-python
+scipy
+statsmodels
+shapely
+roifile
+openpyxl
+xlrd
+
